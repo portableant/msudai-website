@@ -21,11 +21,11 @@
   "license": "ISC",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.0.0",
-    "@fullhuman/postcss-purgecss": "^7.0.2",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
     "@popperjs/core": "^2.11.8",
     "autoprefixer": "^10.4.21",
     "bootstrap": "^5.3.7",
-    "purgecss": "^7.0.2",
+    "purgecss": "^9.1.0",
     "sass": "^1.89.2"
   },
   "devDependencies": {
